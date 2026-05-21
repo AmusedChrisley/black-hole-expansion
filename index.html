@@ -5,8 +5,32 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>black-hole-expansion</title>
+    <link href="/src/style.css" rel="stylesheet">
   </head>
-  <body>
+  <body class="flex flex-col h-screen">
+      <header class="bg-blue-500 text-white italic text-7xl text-center">
+        <h1>Black Hole Expansion</h1>
+      
+      </header>
+
+      <main class="flex flex-1">
+        <div class="flex-1 bg-red-500">
+          <!--clicker-->
+          <p id="scoreDisplay">Score</p>
+          <button id="clicker">
+            <img src="/src/assets/blackhole.png" class="w-1/2">
+          </button>
+          
+        </div>
+
+        <div class="flex-1 bg-orange-500">
+          
+          <!--store-->
+
+          
+        </div>
+      </main>
+      
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
   </body>
