@@ -8,24 +8,49 @@
     <link href="/src/style.css" rel="stylesheet">
   </head>
   <body class="flex flex-col h-screen">
-      <header class="bg-blue-500 text-white italic text-7xl text-center">
+      <header class="bg-blue-500/50 text-white italic text-7xl text-center">
         <h1>Black Hole Expansion</h1>
       
       </header>
 
       <main class="flex flex-1">
-        <div class="flex-1 bg-red-500">
+        <div class="flex-1 flex gap-20 justify-center items-center flex-col-reverse">
           <!--clicker-->
-          <p id="scoreDisplay">Score</p>
-          <button id="clicker">
-            <img src="/src/assets/blackhole.png" class="w-1/2">
+          
+          <p id="scoreDisplay" class="text-2xl text-white text-center">0 mass</p> 
+          <button id="clicker" class="active:scale-95">
+            <img src="/src/assets/blackhole.png" class=" text-center">
           </button>
           
         </div>
 
-        <div class="flex-1 bg-orange-500">
-          
+        <div class="flex flex-col gap-52 jusitfy-center items-center flex-1 bg-black/50">
+          <br>
+          <h2 class=" text-white italic text-7xl text-center">
+            Store
+          </h2>
           <!--store-->
+          
+          <button id ="upgradeOne" class="bg-black padding 300px text-2xl text-white border-0">
+           <p id="upgradeOneCount">0 Gas Pistols</p>
+          <br>
+          <p>Unlocks at 100 mass</p>
+
+         </button>
+
+         <button id="upgradeTwo" class="bg-black padding px-10 text-2xl text-white border-0">
+          <p id="upgradeTwoCount">0 Dust Cannons</p>
+          <br>
+        <p>Unlocks at 500 mass</p>
+         </button>
+
+         <button id="upgradeThree" class="bg-black padding 300px text-2xl text-white border-0">
+          <p id="upgradeThreeCount">0 Interstellar Star Ships</p>
+          <br>
+          <p>Unlocks at 3000 mass</p>
+
+
+         </button>
 
           
         </div>
