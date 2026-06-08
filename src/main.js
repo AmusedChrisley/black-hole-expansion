@@ -43,7 +43,7 @@ function updateScore(amount) {
 let scoreDisplay = document.getElementById("scoreDisplay")
 
 clicker.addEventListener("click", function () {
-  let clickAmt = 1 + (gasPistols ** 1.05) + (dustCannons ** 10.05)
+  let clickAmt = 1 + (Mercury ** 1.05) + (Mars ** 10.05)
 
   soundEffectOne.play()
   updateScore(clickAmt)
@@ -51,13 +51,13 @@ clicker.addEventListener("click", function () {
 
 let upgradeOne = document.getElementById("upgradeOne")
 let upgradeOneCount = document.getElementById("upgradeOneCount")
-let gasPistols = 0
+let Mercury = 0
 
 upgradeOne.addEventListener("click", function () {
-  if (score >= 100) {
-    updateScore(-100)
-    gasPistols++
-    upgradeOneCount.innerText = gasPistols + " Gas Pistols"
+  if (score >= 50) {
+    updateScore(-50)
+    Mercury++
+    upgradeOneCount.innerText = Mercury + " Mercury"
   }
 
   else {
@@ -68,15 +68,15 @@ upgradeOne.addEventListener("click", function () {
 
 let upgradeTwo = document.getElementById("upgradeTwo")
 let upgradeTwoCount = document.getElementById("upgradeTwoCount")
-let dustCannons = 0
+let Mars = 0
 
 
 
 upgradeTwo.addEventListener("click", function () {
-  if (score >= 500) {
-    updateScore(-500)
-    dustCannons++
-    upgradeTwoCount.innerText = dustCannons + " Dust Cannons"
+  if (score >= 300) {
+    updateScore(-300)
+    Mars++
+    upgradeTwoCount.innerText = Mars + " Mars"
   }
 
   else {
@@ -87,15 +87,15 @@ upgradeTwo.addEventListener("click", function () {
 
 let upgradeThree = document.getElementById("upgradeThree")
 let upgradeThreeCount = document.getElementById("upgradeThreeCount")
-let interstellarStarShips = 0
+let Venus = 0
 
 
 
 upgradeThree.addEventListener("click", function () {
-  if (score >= 2500) {
-    updateScore(-2500)
-    interstellarStarShips++
-    upgradeThreeCount.innerText = interstellarStarShips + " Interstellar Star Ships"
+  if (score >= 3000) {
+    updateScore(-3000)
+    Venus++
+    upgradeThreeCount.innerText = Venus + " Venus"
   }
 
   else {
@@ -106,7 +106,7 @@ upgradeThree.addEventListener("click", function () {
 
 
 function gameLoop () {
-  let clickAmt = (interstellarStarShips ** 7.05)
+  let clickAmt = (Mercury ** 1.05)
 
   updateScore(clickAmt)
 
