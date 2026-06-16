@@ -115,6 +115,33 @@ function gameLoop () {
     backgroundMusicTwo.play()
   }
 
+  let upgradeFour = document.getElementById("upgradeFour")
+let upgradeFourCount = document.getElementById("upgradeFourCount")
+let Earth = 0
+
+upgradeFour.addEventListener("click", function () {
+  if (score >= 20000) {
+    updateScore(-20000)
+    Earth++
+    upgradeFourCount.innerText = Earth + " Earth"
+  }
+
+  else {
+    alert('If you are a broke boy just say so')
+  }
+
+})
+
 }
 
 setInterval(gameLoop, 1000)
+
+
+function superMiniBlackHole() {
+ if (Math.random () < 0.1) {
+  
+   document.body.getElementById.toggle ('invisible')
+ }
+}
+
+setInterval(gameLoop,10000)
